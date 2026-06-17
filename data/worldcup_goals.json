@@ -1,0 +1,62 @@
+[
+  {
+    "player": "Youssef En-Nesyri",
+    "year": 2022,
+    "minute": 42,
+    "stage": "Quarter-Final",
+    "opponent": "Portugal",
+    "goal_description": "The historic towering header, jumping 2.78 meters into the sky.",
+    "era_avg_goals_per_game": 2.69,
+    "team_possession_pct": 27.0
+  },
+  {
+    "player": "Abderrazak Khairi",
+    "year": 1986,
+    "minute": 19,
+    "stage": "Group Stage",
+    "opponent": "Portugal",
+    "goal_description": "A brilliant long-range strike that sparked a historic 3-1 win.",
+    "era_avg_goals_per_game": 2.54,
+    "team_possession_pct": 38.0
+  },
+  {
+    "player": "Kylian Mbappé",
+    "year": 2022,
+    "minute": 81,
+    "stage": "Final",
+    "opponent": "Argentina",
+    "goal_description": "Stunning first-time volley to equalize in 97 seconds.",
+    "era_avg_goals_per_game": 2.69,
+    "team_possession_pct": 46.0
+  },
+  {
+    "player": "Lionel Messi",
+    "year": 2022,
+    "minute": 108,
+    "stage": "Final",
+    "opponent": "France",
+    "goal_description": "A gritty extra-time rebound crossing the line to regain the lead.",
+    "era_avg_goals_per_game": 2.69,
+    "team_possession_pct": 54.0
+  },
+  {
+    "player": "Neymar Jr",
+    "year": 2022,
+    "minute": 105,
+    "stage": "Quarter-Final",
+    "opponent": "Croatia",
+    "goal_description": "Brilliant tiki-taka combinations slicing through the defense in extra time.",
+    "era_avg_goals_per_game": 2.69,
+    "team_possession_pct": 51.0
+  },
+  {
+    "player": "Pelé",
+    "year": 1958,
+    "minute": 55,
+    "stage": "Final",
+    "opponent": "Sweden",
+    "goal_description": "Flicked the ball over a defender and volleyed it home cleanly.",
+    "era_avg_goals_per_game": 3.6,
+    "team_possession_pct": 58.0
+  }
+]
